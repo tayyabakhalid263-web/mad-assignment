@@ -1,0 +1,18 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+/app/build
+
+# Private Firebase config - kabhi commit nahi karni
+google-services.json
+/app/google-services.json
+
+# Signing keys
+*.jks
+*.keystore
